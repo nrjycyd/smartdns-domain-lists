@@ -4,13 +4,13 @@
 
 <!-- STATS_START -->
 
-🔔 最后更新时间：2026-12-20 09:45:48
+🔔 最后更新时间：2026-12-21 09:56:56
 
 | 规则类型 | 数量 | 较上次更新 |
 |:---------|------:|:----------|
-| DIRECT | 107942 | ![diff](https://img.shields.io/static/v1?label=&message=%2B1&color=brightgreen&style=flat-square) |
-| PROXY | 26854 | ![diff](https://img.shields.io/static/v1?label=&message=%2B12&color=brightgreen&style=flat-square) |
-| REJECT | 216796 | ![diff](https://img.shields.io/static/v1?label=&message=%2B296&color=brightgreen&style=flat-square) |
+| DIRECT | 107852 | ![diff](https://img.shields.io/static/v1?label=&message=-90&color=red&style=flat-square) |
+| PROXY | 26884 | ![diff](https://img.shields.io/static/v1?label=&message=%2B30&color=brightgreen&style=flat-square) |
+| REJECT | 217169 | ![diff](https://img.shields.io/static/v1?label=&message=%2B373&color=brightgreen&style=flat-square) |
 | APPLE_CN | 165 | ![diff](https://img.shields.io/static/v1?label=&message=0&color=lightgrey&style=flat-square) |
 | GOOGLE_CN | 112 | ![diff](https://img.shields.io/static/v1?label=&message=0&color=lightgrey&style=flat-square) |
 | PCDN | 35 | ![diff](https://img.shields.io/static/v1?label=&message=0&color=lightgrey&style=flat-square) |
