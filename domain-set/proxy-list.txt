@@ -11,6 +11,7 @@
 -.adeventtracker.spotify.com:@ads
 -.adfstat.yandex.ru:@ads
 -.adobeereg.com
+-.ads-api.twitter.com:@ads
 -.ads-gate.wildberries.ru:@ads
 -.ads-img.mozilla.org:@ads
 -.ads-integration.rustore.ru:@ads
@@ -100,7 +101,6 @@
 -.crl.versign.net
 -.databank.worldbank.org
 -.datarouter.apps.netherrealm.com
--.dc.applicationinsights.azure.com:@telemetry
 -.dc.services.visualstudio.com:@telemetry
 -.deribit.cdn.prismic.io
 -.deutschewelle.h-cdn.com
@@ -130,7 +130,6 @@
 -.licdn.cn.cdn20.com
 -.link.theplatform.com
 -.live-patreon-marketing.pantheonsite.io
--.live.applicationinsights.azure.com:@telemetry
 -.log.strm.yandex.ru:@ads,@telemetry
 -.loyalnost-adv.ozon.ru:@ads
 -.marketing-info.wildberries.ru:@ads
@@ -222,6 +221,8 @@
 -.stats.rustore.ru:@ads,@telemetry
 -.stats.telega.info:@ads,@telemetry
 -.stats.vk-portal.net:@ads,@telemetry
+-.stats.wordpress.com:@telemetry
+-.stats.wp.com:@telemetry
 -.stdtime.gov.hk
 -.straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 -.supercell.helpshift.com
@@ -1167,6 +1168,8 @@ adpl.org.hk
 adporn.cc
 adpornu.xyz
 ads-api.duolingo.com
+ads-api.tiktok.com
+ads-sg.tiktok.com
 ads.sber.ru
 ads.viqeo.tv
 ads.yandex
@@ -2478,6 +2481,7 @@ applexpo.net
 applezh.com
 applf.com
 applfe.com
+applicationinsights.azure.com
 applicationinsights.io
 applicationinsights.net
 applle.com
@@ -12626,7 +12630,6 @@ imtagram.com
 imtintl.com
 imzog.com
 in-bank.ru
-in.applicationinsights.azure.com
 inaporn.com
 inasian.club
 inbox.ru
@@ -12789,6 +12792,7 @@ instgram.com
 institut-tibetain.org
 instituteofwar.org
 insuyo.xyz
+int-azure-api.net
 intagram.com
 intagrm.com
 intc.com
@@ -16652,6 +16656,7 @@ namethatporn.com
 namethatpornad.com
 namu.wiki
 nan-net.com
+nano.org
 nanopool.org
 nantobank.co.jp
 nanyang.com
@@ -19944,6 +19949,7 @@ regex101.com
 regiongold.com
 registerhulu.com
 registeridm.com
+regprivate.ru
 reiporno.com
 relateiq.com
 relay.firefox.com
@@ -21845,6 +21851,7 @@ starlink.com
 starott.com
 starp2p.com
 starplus.com
+starrails.com
 starship-ent.com
 starsze.icu
 start.com
@@ -23747,6 +23754,7 @@ ustream.tv
 usvimosquito.com
 usvimosquitoproject.com
 utdstc.com
+utopia.cool
 utopianpal.com
 uug22.com
 uug23.com
@@ -25228,6 +25236,7 @@ wilsoncenter.org
 wimpmusic.com
 windows
 windows-int.net
+windows-ppe.net
 windows.com
 windows.net
 windows.nl
